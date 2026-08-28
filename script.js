@@ -334,9 +334,7 @@
       const messages = [
         '🚨 TOO LATE. THE BUTTON HAS BEEN PRESSED.',
         'Hind has been promoted to CEO of questionable decisions.',
-        'Breaking news: local woman turns 18. Scientists remain confused.',
         'The committee has reviewed the photo. The verdict is: iconic.',
-        'ERROR 18: maturity.exe could not be found.',
         'Congratulations. You have unlocked: adult responsibilities™.'
       ];
 
