@@ -332,10 +332,8 @@
       const result = qs('#memeResult');
 
       const messages = [
-        '🚨 TOO LATE. THE BUTTON HAS BEEN PRESSED.',
-        'Hind has been promoted to CEO of questionable decisions.',
+        // '🚨 TOO LATE. THE BUTTON HAS BEEN PRESSED.',
         'The committee has reviewed the photo. The verdict is: iconic.',
-        'Congratulations. You have unlocked: adult responsibilities™.'
       ];
 
       if (!result) return;
