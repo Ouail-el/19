@@ -1,335 +1,335 @@
-<!DOCTYPE html>
+<!-- <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#f7f0e8">
-  <meta name="description" content="A little birthday corner for Hind.">
-  <title>Hind — XVIII ♡</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0"
+  />
+
+  <title>hhhhhh</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      min-height:100vh;
+      overflow:hidden;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding:20px;
+      background:linear-gradient(135deg,#ffb6c1,#ffcce0,#ffd6ea);
+      position:relative;
+    }
+
+    .container{
+      width:100%;
+      max-width:420px;
+      background:rgba(255,255,255,0.2);
+      backdrop-filter:blur(10px);
+      border-radius:28px;
+      padding:28px 22px;
+      text-align:center;
+      box-shadow:0 10px 35px rgba(0,0,0,0.15);
+      animation:float 3s ease-in-out infinite;
+      position:relative;
+      z-index:2;
+    }
+
+    @keyframes float{
+      0%,100%{
+        transform:translateY(0px);
+      }
+      50%{
+        transform:translateY(-8px);
+      }
+    }
+
+    .emoji{
+      font-size:70px;
+      animation:bounce 1.5s infinite;
+    }
+
+    @keyframes bounce{
+      0%,100%{
+        transform:translateY(0);
+      }
+      50%{
+        transform:translateY(-10px);
+      }
+    }
+
+    h1{
+      margin-top:10px;
+      color:white;
+      font-size:clamp(2.2rem, 8vw, 4rem);
+      text-shadow:2px 2px 10px rgba(0,0,0,0.2);
+    }
+
+    .subtitle{
+      margin-top:8px;
+      color:white;
+      font-size:1rem;
+      opacity:0.95;
+    }
+
+    .message{
+      margin-top:25px;
+      color:white;
+      line-height:1.8;
+      font-size:1rem;
+    }
+
+    .buttons{
+      margin-top:30px;
+      display:flex;
+      justify-content:center;
+      gap:14px;
+      flex-wrap:wrap;
+    }
+
+    button{
+      border:none;
+      border-radius:999px;
+      padding:14px 22px;
+      font-size:1rem;
+      cursor:pointer;
+      transition:0.25s;
+      font-weight:bold;
+      min-width:130px;
+    }
+
+    .yes{
+      background:white;
+      color:#ff4f87;
+    }
+
+    .yes:active{
+      transform:scale(0.95);
+    }
+
+    .no{
+      background:#ff4f87;
+      color:white;
+      position:relative;
+    }
+
+    .popup{
+      position:fixed;
+      top:20px;
+      left:50%;
+      transform:translateX(-50%);
+      background:white;
+      color:#ff4f87;
+      padding:12px 18px;
+      border-radius:20px;
+      font-weight:bold;
+      display:none;
+      z-index:10;
+      animation:pop 0.4s ease;
+    }
+
+    @keyframes pop{
+      from{
+        transform:translateX(-50%) scale(0);
+      }
+      to{
+        transform:translateX(-50%) scale(1);
+      }
+    }
+
+    .success{
+      margin-top:25px;
+      color:white;
+      font-size:1.3rem;
+      display:none;
+      animation:fade 1s ease;
+    }
+
+    @keyframes fade{
+      from{
+        opacity:0;
+      }
+      to{
+        opacity:1;
+      }
+    }
+
+    .floating{
+      position:absolute;
+      top:-50px;
+      animation:fall linear forwards;
+      pointer-events:none;
+      z-index:1;
+    }
+
+    @keyframes fall{
+      to{
+        transform:translateY(120vh) rotate(360deg);
+      }
+    }
+
+    @media(max-width:480px){
+
+      .container{
+        padding:24px 18px;
+      }
+
+      .message{
+        font-size:0.95rem;
+      }
+
+      button{
+        width:100%;
+      }
+
+      .buttons{
+        flex-direction:column;
+      }
+    }
+
+  </style>
 </head>
 <body>
-  <div class="grain"></div>
-  <div id="particles" aria-hidden="true"></div>
 
-  <header class="topbar">
-    <a class="mini-logo" href="#top" aria-label="Back to top">H<span>♡</span></a>
-    <div class="progress"><span id="progressBar"></span></div>
-    <button class="sound-btn" id="soundBtn" type="button" aria-label="Toggle sound">♪</button>
-  </header>
-
-  <main>
-    <!-- 01 / HERO -->
-    <section class="hero section" id="top" data-section="01">
-      <div class="eyebrow">A VERY IMPORTANT MESSAGE</div>
-
-      <div class="hero-vinyl" aria-hidden="true">
-        <div class="hero-record">
-          <div class="hero-label">
-            <svg class="lily-svg" viewBox="0 0 100 100">
-              <path d="M50 55 C25 48 12 27 20 10 C39 16 49 31 50 55"/>
-              <path d="M50 55 C75 48 88 27 80 10 C61 16 51 31 50 55"/>
-              <path d="M50 55 C45 30 51 9 68 5 C77 28 68 46 50 55"/>
-              <path d="M50 55 C55 30 49 9 32 5 C23 28 32 46 50 55"/>
-              <circle cx="50" cy="55" r="4"/>
-            </svg>
-          </div>
-        </div>
-      </div>
-
-      <div class="hero-number">XVIII</div>
-      <p class="arabic">Happy birthday ♡</p>
-      <h1>Hind,<br><em>you're 18.</em></h1>
-      <p class="hero-copy">Which is honestly a little concerning.<br>So naturally, I made you a website.</p>
-      <button class="primary-btn" id="startBtn" type="button">Enter at your own risk <span>→</span></button>
-      <p class="scroll-hint">scroll slowly ↓</p>
-    </section>
-
-    <!-- 02 / SIDE A -->
-    <section class="side-a section" id="sideA" data-section="02">
-      <div class="section-tag">02 / SIDE A</div>
-
-      <div class="side-a-head">
-        <div>
-          <p class="eyebrow">A LITTLE BIRTHDAY RECORD</p>
-          <h2>Wishes, track by track.</h2>
-          <p class="section-sub">Tap a track to open it. The record remembers your selection.</p>
-        </div>
-        <div class="album-mark">H<br><span>XVIII</span></div>
-      </div>
-
-      <div class="tracks">
-        <details class="track" open data-track="A1">
-          <summary>
-            <span class="track-num">A1</span>
-            <span class="track-name">Intro — Eighteen</span>
-            <span class="track-time">0:18</span>
-          </summary>
-          <p class="track-message">
-            Eighteen is the track where the intro fades and the real song
-            starts. You've spent years becoming exactly who you are — funny,
-            a little dramatic in the best way. Consider this
-            the opening bars of the part where the whole world gets to
-            hear it too.
-          </p>
-        </details>
-
-        <details class="track" data-track="A2">
-          <summary>
-            <span class="track-num">A2</span>
-            <span class="track-name">Low End, Loyal Heart</span>
-            <span class="track-time">3:12</span>
-          </summary>
-          <p class="track-message">
-            Every great PARTYNEXTDOOR record has that bassline you feel
-            before you hear it — steady, a little moody, always there.
-            That's you as a friend. Whatever's playing, whatever mood the
-            room is in, you're the low end holding it all together.
-          </p>
-        </details>
-
-        <details class="track" data-track="A3">
-          <summary>
-            <span class="track-num">A3</span>
-            <span class="track-name">Good Days</span>
-            <span class="track-time">4:20</span>
-          </summary>
-          <p class="track-message">
-            Borrowing the title, not the lyrics — because if anyone
-            deserves a run of nothing but good days, soft mornings, and
-            zero notes from anyone, it's you. May eighteen be less
-            "figuring it out" and more "already knew."
-          </p>
-        </details>
-
-        <details class="track" data-track="A4">
-          <summary>
-            <span class="track-num">A4</span>
-            <span class="track-name">Solo, Never Alone</span>
-            <span class="track-time">2:54</span>
-          </summary>
-          <p class="track-message">
-            JENNIE taught a whole generation how to walk into a room like
-            you own it — solo, sure of yourself, no explanation needed.
-            You already move like that. This year, do it louder. And
-            remember: solo doesn't mean by yourself. We're right behind you.
-          </p>
-        </details>
-
-        <details class="track" data-track="A5">
-          <summary>
-            <span class="track-num">A5</span>
-            <span class="track-name">Outro — Encore</span>
-            <span class="track-time">1:18</span>
-          </summary>
-          <p class="track-message">
-            No outro really ends a good album — it just leaves room for an
-            encore. So here's to eighteen, and to every year after it
-            getting an encore of its own. Happy birthday, Hind.
-          </p>
-        </details>
-      </div>
-    </section>
-
-    <!-- 03 / HIND.EXE -->
-    <section class="warning section" id="warning" data-section="03">
-      <div class="section-tag">03 / OFFICIAL NOTICE</div>
-      <div class="warning-box terminal-box">
-        <div class="warning-head"><span class="warning-dot"></span> HIND.EXE</div>
-        <div class="terminal-line" id="terminalLine">AGE UPDATE DETECTED.</div>
-        <div class="warning-icon">⚠</div>
-        <h2>Version 17.0 → 18.0</h2>
-        <p>The system has detected that the subject has reached <strong>18 years of age.</strong></p>
-        <ul>
-          <li>Responsibility may increase unexpectedly.</li>
-          <li>Bad decisions may become more sophisticated.</li>
-          <li>Being told “you're still a kid” is no longer technically valid.</li>
-        </ul>
-        <button class="dark-btn" id="warningBtn" type="button">Continue anyway</button>
-        <div class="warning-status" id="warningStatus">status: awaiting confirmation...</div>
-      </div>
-    </section>
-
-    <!-- 04 / 18 THINGS -->
-    <section class="things section" id="things" data-section="04">
-      <div class="section-tag">04 / A FEW OBSERVATIONS</div>
-      <h2>18 little things<br><em>about you.</em></h2>
-      <p class="section-intro">Tap them. You don't have to open all of them.</p>
-      <div class="things-grid" id="thingsGrid"></div>
-    </section>
-
-    <!-- 05 / EVIDENCE -->
-    <section class="evidence section" id="evidence" data-section="05">
-      <div class="section-tag">05 / THE EVIDENCE</div>
-      <div class="evidence-layout">
-        <div class="photo-frame">
-          <button class="photo-button" id="photoViewerBtn" type="button" aria-label="Open photo fullscreen">
-            <img src="assets/images/hind-funny.png" alt="A funny photo of Hind" id="hindPhoto">
-            <span class="zoom-label">tap to inspect ↗</span>
-          </button>
-          <div class="caption">EXHIBIT A — CLASSIFIED</div>
-        </div>
-
-        <div class="evidence-copy">
-          <span class="stamp">CONFIDENTIAL</span>
-          <h2>We have<br><em>evidence.</em></h2>
-          <p>After extensive investigation, the committee has reached one conclusion:</p>
-          <p class="big-claim">This girl should probably not be given too much power.</p>
-          <button class="danger-btn" id="memeBtn" type="button">DO NOT PRESS</button>
-          <div class="meme-result" id="memeResult" aria-live="polite"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 06 / QUIZ -->
-    <section class="quiz section" id="quiz" data-section="06">
-      <div class="section-tag">06 / MINI QUIZ</div>
-      <h2>How well do<br><em>you know yourself?</em></h2>
-      <p class="section-intro">There are no wrong answers. Probably.</p>
-
-      <div class="quiz-card" id="quizCard">
-        <div class="quiz-count" id="quizCount">QUESTION 1 / 5</div>
-        <h3 id="quizQuestion"></h3>
-        <div class="quiz-options" id="quizOptions"></div>
-      </div>
-
-      <div class="quiz-result" id="quizResult" hidden>
-        <div class="result-stars">✦ ✦ ✦</div>
-        <h3 id="quizScore"></h3>
-        <p id="quizMessage"></p>
-        <button class="outline-btn" id="quizAgain" type="button">Take it again</button>
-      </div>
-    </section>
-
-    <!-- 07 / LILY GARDEN + LETTER -->
-    <section class="garden section" id="garden" data-section="07">
-      <div class="section-tag">07 / THE GARDEN</div>
-
-      <div class="garden-layout">
-        <div class="garden-visual" aria-label="A small garden of lilies">
-          <svg class="garden-lily lily-one" viewBox="0 0 120 200">
-            <path class="stem" d="M60 200 C62 150 58 105 60 60"/>
-            <path class="leaf" d="M60 135 C35 120 23 100 22 84 C47 88 58 105 60 135"/>
-            <path class="leaf" d="M60 155 C83 140 98 120 98 103 C75 108 63 125 60 155"/>
-            <g class="flower">
-              <path class="petal petal-1" d="M60 70 C28 60 10 36 24 12 C45 18 57 38 60 70"/>
-              <path class="petal petal-2" d="M60 70 C92 60 110 36 96 12 C75 18 63 38 60 70"/>
-              <path class="petal petal-3" d="M60 70 C48 42 51 14 68 5 C82 31 76 55 60 70"/>
-              <path class="petal petal-4" d="M60 70 C72 42 69 14 52 5 C38 31 44 55 60 70"/>
-              <circle class="lily-center" cx="60" cy="70" r="5"/>
-            </g>
-          </svg>
-
-          <svg class="garden-lily lily-two" viewBox="0 0 120 200">
-            <path class="stem" d="M60 200 C58 150 64 108 60 68"/>
-            <path class="leaf" d="M60 145 C85 130 96 112 98 95 C76 100 63 117 60 145"/>
-            <g class="flower">
-              <path class="petal petal-1" d="M60 78 C32 67 16 45 27 22 C47 28 57 45 60 78"/>
-              <path class="petal petal-2" d="M60 78 C88 67 104 45 93 22 C73 28 63 45 60 78"/>
-              <path class="petal petal-3" d="M60 78 C49 50 53 22 68 15 C80 40 75 62 60 78"/>
-              <path class="petal petal-4" d="M60 78 C71 50 67 22 52 15 C40 40 45 62 60 78"/>
-              <circle class="lily-center" cx="60" cy="78" r="4"/>
-            </g>
-          </svg>
-
-          <svg class="garden-lily lily-three" viewBox="0 0 120 200">
-            <path class="stem" d="M60 200 C64 145 56 105 60 62"/>
-            <path class="leaf" d="M60 150 C37 135 28 116 27 100 C48 105 58 121 60 150"/>
-            <path class="leaf" d="M60 175 C83 160 93 141 94 125 C73 130 62 145 60 175"/>
-            <g class="flower">
-              <path class="petal petal-1" d="M60 72 C31 62 13 39 25 16 C45 22 57 41 60 72"/>
-              <path class="petal petal-2" d="M60 72 C89 62 107 39 95 16 C75 22 63 41 60 72"/>
-              <path class="petal petal-3" d="M60 72 C49 44 52 18 67 9 C79 34 75 56 60 72"/>
-              <path class="petal petal-4" d="M60 72 C71 44 68 18 53 9 C41 34 45 56 60 72"/>
-              <circle class="lily-center" cx="60" cy="72" r="5"/>
-            </g>
-          </svg>
-
-          <div class="garden-note">LILIES / FOR HIND</div>
-        </div>
-
-        <div class="garden-letter">
-          <p class="wish-kicker">for you</p>
-          <h2>I hope you<br><em>keep blooming.</em></h2>
-          <p>There's something about lilies that feels right for this. They're soft without being fragile, beautiful without needing to try too hard.</p>
-          <p>And I hope eighteen gives you the same kind of space to grow into whoever you want to be.</p>
-          <p>You don't have to have everything figured out. You just have to keep going.</p>
-          <p class="signature">— from a friend,</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 08 / LETTER -->
-    <section class="letter section" id="letter" data-section="08">
-      <div class="section-tag">08 / FROM ME TO YOU</div>
-      <div class="letter-paper">
-        <div class="letter-top">29 / 08 / 2026</div>
-        <h2>Dear Hind,</h2>
-        <div class="letter-body">
-          <p>So... you're eighteen now. That's weird.</p>
-          <p>I hope this year gives you ridiculous laughs, peaceful days, unexpected adventures, people who make you feel loved, and a lot of moments you'll want to keep forever.</p>
-          <p>Don't rush into becoming some perfect adult version of yourself. You're allowed to figure things out as you go.</p>
-          <p>And please stay exactly the right amount of chaotic.</p>
-          <p class="signature">Happy birthday, Hind.<br>♡</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 09 / MAKE A WISH -->
-    <section class="wish section" id="wish" data-section="09">
-      <div class="section-tag">10 / ONE LAST THING</div>
-
-      <div class="wish-wrap">
-        <p class="wish-kicker">make a wish</p>
-        <h2>Close your eyes.<br><em>Make it a good one.</em></h2>
-
-        <button class="candle" id="candleBtn" type="button" aria-label="Blow out the birthday candle">
-          <span class="flame"></span>
-          <span class="wick"></span>
-          <span class="candle-body"></span>
-        </button>
-
-        <p id="candleHint">tap the candle</p>
-
-        <div class="final-reveal" id="finalReveal" hidden>
-          <div class="final-petals" aria-hidden="true">✦　❀　✦　❀　✦</div>
-          <p>and just like that...</p>
-          <h2>Happy 18th,<br><em>Hind ✨</em></h2>
-          <p>May this chapter be your best one yet.</p>
-
-          <div class="wish-message-card" id="wishMessageCard">
-            <p class="wish-kicker">one more little thing</p>
-            <h3>Write your wish.</h3>
-            <p class="wish-private-note">No one else will see it other than you. ♡</p>
-            <textarea id="wishInput" maxlength="500" rows="4" placeholder="write whatever you want..." aria-label="Your birthday wish"></textarea>
-            <div class="wish-actions">
-              <button class="outline-btn" id="keepWishBtn" type="button">Keep it here ♡</button>
-              <button class="small-btn send-wish-btn" id="sendWishBtn" type="button">Send it to me ✦</button>
-            <!-- </div>
-            <p class="wish-send-note">If you choose “Send it to me”, your wish will be sent to the birthday creator.</p> -->
-            <div class="wish-status" id="wishStatus" aria-live="polite"></div>
-          </div>
-
-          <button class="small-btn replay-after-wish" id="replayBtn" type="button">↻ replay the beginning</button>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <div class="photo-modal" id="photoModal" hidden>
-    <button class="modal-close" id="photoClose" type="button" aria-label="Close photo">×</button>
-    <img src="assets/images/hind-funny.png" alt="Hind" id="modalPhoto">
+  <div class="popup" id="popup">
+    STOP TRYING TO CLICK NO 😭
   </div>
 
-  <div class="note-modal" id="noteModal" hidden>
-    <div class="note-modal-inner">
-      <button class="modal-close" id="noteClose" type="button" aria-label="Close note">×</button>
-      <span id="noteNumber">01</span>
-      <h2 id="noteTitle">For you.</h2>
-      <p id="noteText"></p>
+  <div class="container">
+
+    <div class="emoji">🥺👉👈</div>
+
+    <h1>SORRYYY</h1>
+
+    <div class="subtitle">
+      Certified Drama Queen™
     </div>
+
+    <div class="message">
+      Dear hindoxii the mother of dragons, the smartest of girls 💖<br><br>
+
+      I sincerely apologize for my absolutely unnecessary behavior 💀<br><br>
+
+      After a very deep investigation lasting almost
+      <b>11 minutes</b>, I discovered that...
+      you were right 😭<br><br>
+
+      Please forgive this emotionally confused potato 🥔
+    </div>
+
+    <div class="buttons">
+      <button class="yes" onclick="forgive()">
+        Forgive Me 😎
+      </button>
+
+      <button class="no" id="noBtn">
+        Nope 😤
+      </button>
+    </div>
+
+    <div class="success" id="success">
+      YAYYYYY 🎉<br>
+      Friendship Saved Successfully 💖
+    </div>
+
   </div>
 
-  <script src="script.js"></script>
+  <script>
+
+    // floating emojis
+    function createFloating(){
+      const item = document.createElement("div");
+
+      item.className = "floating";
+
+      const emojis = ["💖","✨","💕","😭","💀","🥺"];
+
+      item.innerHTML = emojis[Math.floor(Math.random()*emojis.length)];
+
+      item.style.left = Math.random() * window.innerWidth + "px";
+
+      item.style.fontSize =
+        (20 + Math.random()*25) + "px";
+
+      item.style.animationDuration =
+        (4 + Math.random()*5) + "s";
+
+      document.body.appendChild(item);
+
+      setTimeout(()=>{
+        item.remove();
+      },9000);
+    }
+
+    setInterval(createFloating,300);
+
+    // running NO button
+    const noBtn = document.getElementById("noBtn");
+
+    function moveButton(){
+
+      const maxX = window.innerWidth - noBtn.offsetWidth - 20;
+      const maxY = window.innerHeight - noBtn.offsetHeight - 20;
+
+      const x = Math.random() * maxX;
+      const y = Math.random() * maxY;
+
+      noBtn.style.position = "fixed";
+      noBtn.style.left = `${x}px`;
+      noBtn.style.top = `${y}px`;
+
+      const popup = document.getElementById("popup");
+
+      popup.style.display = "block";
+
+      setTimeout(()=>{
+        popup.style.display = "none";
+      },900);
+    }
+
+    noBtn.addEventListener("mouseover", moveButton);
+    noBtn.addEventListener("touchstart", moveButton);
+
+    // forgive button
+    function forgive(){
+
+      document.getElementById("success").style.display = "block";
+
+      for(let i=0;i<80;i++){
+
+        const confetti = document.createElement("div");
+
+        const arr = ["🎉","✨","💖","🥳"];
+
+        confetti.innerHTML =
+          arr[Math.floor(Math.random()*arr.length)];
+
+        confetti.className = "floating";
+
+        confetti.style.left =
+          Math.random()*window.innerWidth + "px";
+
+        confetti.style.fontSize = "30px";
+
+        confetti.style.animationDuration =
+          (2 + Math.random()*2) + "s";
+
+        document.body.appendChild(confetti);
+
+        setTimeout(()=>{
+          confetti.remove();
+        },5000);
+      }
+    }
+
+  </script>
+
 </body>
-</html>
+</html> -->
